@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data (Don't commit datasets)
+data/raw/
+data/processed/
+*.zip
+*.xls
+*.csv
+
+# Models (Binaries are large usually)
+models/
+*.pkl
+
+# Environment
+.env
+venv/
+env/
